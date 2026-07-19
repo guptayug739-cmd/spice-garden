@@ -1,0 +1,6 @@
+RewriteEngine On
+RewriteRule ^menu$ customer/menu.php [L]
+RewriteRule ^cart$ customer/cart.php [L]
+RewriteRule ^login$ customer/login.php [L]
+RewriteRule ^register$ customer/register.php [L]
+RewriteRule ^orders$ customer/orders.php [L]
